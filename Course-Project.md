@@ -31,6 +31,7 @@ Create a Jupyter notebook to perform exploratory data analysis for all of the di
 All of your code should be clearly organised in your project github repository. As a general guideline, you should provide sufficient background information and commenting in your repository and code for someone to replicate your analysis. Some specific requirements:
 * your repository must include a README that gives an overview of the project, instructions for using the code, and enough information to allow the user to access the data you used (this can be in a google drive folder, just make sure that you give me access!).
 * your code should be adequately commented, including descriptions of key variables.
+* don't forget to list which version of python the code is written in as well as any and all packages you have used.
 
 ### 4. Project Report
 (50 points, due **Friday 24th April**)
