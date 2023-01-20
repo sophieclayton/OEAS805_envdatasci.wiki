@@ -27,7 +27,7 @@ Create a Jupyter notebook to perform exploratory data analysis for all of the di
 * the spatial and temporal coverage of each of your data types.
 * the level of overlap in coverage and resolution of your different data types.
 
----!>
+--->
 
 ### 1. Project Repository on GitHub
 (15% total course grade, due **Friday 14th April**)
