@@ -7,7 +7,7 @@ Your project should utilise data from a range of sources, including at least one
 ## Components of the capstone project
 You will each create a github repository for your course project. The project is broken down into the following elements which will build towards your final project report.
 
-<! ---
+<?
 
 ### 1. Project Plan 
 (10 points, due **Monday 30th March**)
@@ -27,7 +27,7 @@ Create a Jupyter notebook to perform exploratory data analysis for all of the di
 * the spatial and temporal coverage of each of your data types.
 * the level of overlap in coverage and resolution of your different data types.
 
---->
+?>
 
 ### 1. Project Repository on GitHub
 (15% total course grade, due **Friday 14th April**)
