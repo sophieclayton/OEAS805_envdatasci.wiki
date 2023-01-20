@@ -38,7 +38,7 @@ All of your code should be clearly organised in your project github repository. 
 * your code should be adequately commented, including descriptions of key variables.
 * don't forget to list which version of python the code is written in as well as any and all packages you have used.
 
-### 2. Class presentation
+### 2. Class Presentation
 (15% total course grade, days assigned during final week of semester)
 
 ### 3. Project Report
